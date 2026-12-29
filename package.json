@@ -7,11 +7,11 @@
   "author": "notmake <2664249910@qq.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/notmake/dsh-conda-env-selector.git"
+    "url": "git+https://github.com/notmake/dsh-conda.git"
   },
-  "homepage": "https://github.com/notmake/dsh-conda-env-selector#readme",
+  "homepage": "https://github.com/notmake/dsh-conda#readme",
   "bugs": {
-    "url": "https://github.com/notmake/dsh-conda-env-selector/issues"
+    "url": "https://github.com/notmake/dsh-conda/issues"
   },
   "keywords": [
     "dsh",

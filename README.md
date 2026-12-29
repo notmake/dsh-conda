@@ -100,7 +100,7 @@ The plugin row accepts these optional fields in the profile's `cordis.patch.yml`
 ## Development
 
 ```sh
-git clone https://github.com/notmake/dsh-conda-env-selector.git
+git clone https://github.com/notmake/dsh-conda.git
 cd dsh-conda-env-selector
 npm install
 npm test

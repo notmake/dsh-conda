@@ -100,7 +100,7 @@ echo "$DSH_CONDA_PYTHON"   # 例如 /home/me/anaconda3/envs/pytorch/bin/python
 ## 开发
 
 ```sh
-git clone https://github.com/notmake/dsh-conda-env-selector.git
+git clone https://github.com/notmake/dsh-conda.git
 cd dsh-conda-env-selector
 npm install
 npm test
