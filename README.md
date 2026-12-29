@@ -1,6 +1,6 @@
 # dsh-conda-env-selector
 
-[![npm](https://img.shields.io/npm/v/@notmake/dsh-conda-env-selector)](https://www.npmjs.com/package/@notmake/dsh-conda-env-selector)
+[![GitHub](https://img.shields.io/badge/GitHub-notmake%2Fdsh--conda-black?logo=github)](https://github.com/notmake/dsh-conda)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A Conda environment selector for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH). It adds a **Conda** control to the conversation header, stores one selected environment per session, and tells the model which environment to use in every turn.
@@ -26,13 +26,13 @@ A Conda environment selector for [DeepSeek Harness](https://github.com/deepseek-
 
 ## Install
 
-From a terminal:
+The plugin is distributed from GitHub; no npm package is required. From a terminal:
 
 ```sh
-dsh plugin --profile web add @notmake/dsh-conda-env-selector
+dsh plugin --profile web add https://github.com/notmake/dsh-conda
 ```
 
-You can also open **Plugins → Add plugin**, enter `@notmake/dsh-conda-env-selector`, and confirm. After installation, refresh the Web UI.
+You can also open **Plugins → Add plugin**, enter `https://github.com/notmake/dsh-conda`, and confirm. After installation, refresh the Web UI.
 
 ## Usage
 

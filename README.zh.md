@@ -1,6 +1,6 @@
 # dsh-conda-env-selector
 
-[![npm](https://img.shields.io/npm/v/@notmake/dsh-conda-env-selector)](https://www.npmjs.com/package/@notmake/dsh-conda-env-selector)
+[![GitHub](https://img.shields.io/badge/GitHub-notmake%2Fdsh--conda-black?logo=github)](https://github.com/notmake/dsh-conda)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 一个为 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）设计的 Conda 环境选择器。它在会话头部添加一个 **Conda** 控件，按会话保存所选环境，并在每一轮把当前环境告知模型。
@@ -26,13 +26,13 @@
 
 ## 安装
 
-终端中执行：
+插件通过 GitHub 仓库分发，不需要 npm 包。终端中执行：
 
 ```sh
-dsh plugin --profile web add @notmake/dsh-conda-env-selector
+dsh plugin --profile web add https://github.com/notmake/dsh-conda
 ```
 
-也可以在 **Plugins → Add plugin** 中输入 `@notmake/dsh-conda-env-selector` 并确认。安装完成后刷新 Web UI。
+也可以在 **Plugins → Add plugin** 中输入 `https://github.com/notmake/dsh-conda` 并确认。安装完成后刷新 Web UI。
 
 ## 使用
 
