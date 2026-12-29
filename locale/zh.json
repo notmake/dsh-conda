@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Conda 环境选择器",
+    "description": "在会话头部添加一个 Conda 控件，用于选择当前会话使用的 Conda 环境。下拉框列出本机发现的 Conda 环境，选择按会话保存，重启后保留，并会被委派的子代理继承。所选环境会在每轮通过运行时上下文告知模型，并以 DSH_CONDA_ENV、DSH_CONDA_PREFIX、DSH_CONDA_PYTHON 三个 shell 变量提供给命令；由于每次 shell 调用都使用全新的 shell，命令应使用 `conda run -p <前缀>` 或上下文中给出的 Python 路径。也可以通过 `/conda` 命令或 `conda_env` 工具进行同样的选择。插件只读取本机 Conda 安装与环境列表，仅把选择写入 Harness 主目录下的独立状态文件，不联网。关闭插件会移除控件、命令、工具、运行时上下文与 DSH_CONDA_* shell 变量，但保留已保存的选择文件。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

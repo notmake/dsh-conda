@@ -1,0 +1,65 @@
+{
+  "name": "@notmake/dsh-conda-env-selector",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Selects a Conda environment per session from the conversation header and exposes it to the model and shell tools.",
+  "license": "MIT",
+  "author": "notmake <2664249910@qq.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/notmake/dsh-conda-env-selector.git"
+  },
+  "homepage": "https://github.com/notmake/dsh-conda-env-selector#readme",
+  "bugs": {
+    "url": "https://github.com/notmake/dsh-conda-env-selector/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "conda",
+    "conda-environment"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js",
+    "test": "node --test test/"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.4",
+    "@deepseek-ai/dsh-typert-protocol": "^0.3.0-rc.4"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.4",
+    "@deepseek-ai/dsh-typert-protocol": "^0.3.0-rc.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-api-gateway"
+      ]
+    }
+  }
+}

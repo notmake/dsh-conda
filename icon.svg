@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="conda-env-cube" x1="7" y1="6" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7CB7FF" />
+      <stop offset="1" stop-color="#4162E6" />
+    </linearGradient>
+  </defs>
+  <path d="M18 6.5 29 12.7v10.6L18 29.5 7 23.3V12.7L18 6.5Z" stroke="url(#conda-env-cube)" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M7.4 12.9 18 19l10.6-6.1M18 19v10.1" stroke="url(#conda-env-cube)" stroke-width="2.2" stroke-linejoin="round" />
+  <circle cx="18" cy="19" r="2.6" fill="#41E1AC" />
+</svg>

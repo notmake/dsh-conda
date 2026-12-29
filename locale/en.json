@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Conda environment selector",
+    "description": "Adds a Conda control to the conversation header for choosing the Conda environment of the current session. The dropdown lists the host's discovered Conda environments and stores the selection per session, so it survives a restart and is inherited by delegated subagents. The chosen environment is restated to the model in every turn's runtime context and exposed through the DSH_CONDA_ENV, DSH_CONDA_PREFIX, and DSH_CONDA_PYTHON shell variables; because every shell call uses a fresh shell, commands should use `conda run -p <prefix>` or the reported Python path. The same selection is available through the `/conda` command and the `conda_env` tool. It reads the local Conda installation and environment list and writes only its own selection file under the Harness home; it makes no network requests. Turning the plugin off removes the control, command, tool, runtime context, and DSH_CONDA_* shell variables while keeping the saved selection file.",
+    "detail": "docs/DETAIL.md"
+  }
+}
